@@ -21,6 +21,9 @@ So lessons:
 Before accepting the offer:
 1. Ask what the training goal is, what and how many publications are expected, and what collaborative work you will need to do. Does all collaborative work have an outcome when you finish the contract? 
 
+I believe this is quite important, ask the lab head: What would you consider a successful outcome for the person in this position after the first year and after N years?
+If they say something general without expecting finished projects. I don't believe they have in mind what the postdoc will start with when they join the lab.
+
 During the training:
 1. Don't complain even if you feel something shouldn't be like that; it only makes your supervisor feel that you can't do that.
 2. Be professional, don't interpret, and maintain good manners.
